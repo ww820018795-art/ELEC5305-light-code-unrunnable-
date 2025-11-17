@@ -3,11 +3,6 @@ Non-speech Signal Recognition
 
 ---
 
-# 📄 Project Report  
-👉 https://github.com/你的GitHub用户名/你的仓库名/blob/main/Yi_Fan_510019277_Project_Report.pdf
-
----
-
 # 📘 Overview
 
 This repository contains :
