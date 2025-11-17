@@ -193,3 +193,7 @@ Wanhao Zhang (SID: 530413457)
 University of Sydney  
 ELEC5305 – Acoustics, Speech & Signal Processing
 
+Because all training data are included in the file, the total size of the file is around 7GB, 
+which is too large of Github. I’m sorry for the inconvenience! 
+
+https://drive.google.com/drive/folders/1VG_aVPM6b2msjtboF3ZcwSeeGeP-sU9u?usp=drive_link
